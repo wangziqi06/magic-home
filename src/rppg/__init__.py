@@ -1,0 +1,1 @@
+# MAGIC - rPPG module

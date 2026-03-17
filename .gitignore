@@ -1,0 +1,42 @@
+# Model weights
+models/
+*.pt
+*.onnx
+*.engine
+*.trt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Data files
+data/
+*.mp4
+*.avi
+*.jpg
+*.png
+*.bmp
+*.csv
+*.npy
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
